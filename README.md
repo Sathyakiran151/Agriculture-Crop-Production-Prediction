@@ -118,5 +118,4 @@ The project demonstrates how historical agricultural data can be processed and u
 
 Linear Regression provided the best performance among the tested models and was selected as the final model.
 
-## Attribution
-Original project: https://github.com/Srinath77-del/Agriculture-Crop-Production-Prediction
+
